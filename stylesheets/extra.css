@@ -1,0 +1,34 @@
+/* Experiment section headers */
+.md-content h2 {
+  border-bottom: 2px solid var(--md-primary-fg-color);
+  padding-bottom: 0.3rem;
+  margin-top: 2rem;
+}
+
+/* Highlight the Question section */
+.md-content h2:first-of-type {
+  color: var(--md-primary-fg-color);
+}
+
+/* Compact tag display in posts */
+.md-tags {
+  margin-bottom: 1rem;
+}
+
+/* Figure captions */
+.md-content figure figcaption {
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* Results tables */
+.md-content table {
+  margin: 1.5rem auto;
+}
+
+/* Code blocks in experiment sections */
+.md-content .highlight {
+  margin: 1rem 0;
+}
